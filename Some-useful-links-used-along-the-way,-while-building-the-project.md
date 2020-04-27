@@ -1,0 +1,4 @@
+### [Toggle list](https://www.w3schools.com/howto/howto_js_toggle_class.asp)
+creating info slats, that hold data retrieved from `json`.
+
+### [Google search knowing more about map method](https://www.google.com/search?newwindow=1&sxsrf=ALeKk00MHi5fxYL3PLVgDLZftMtJvfqr0Q%3A1587658497275&ei=Ab-hXuyuEKOcmgfTp7iYDQ&q=using+map+method+and+foreach&oq=using+map+method+and+foreach&gs_lcp=CgZwc3ktYWIQAzIICCEQFhAdEB46BAgAEEc6BQgAEJECOgIIADoFCAAQgwE6BAgjECc6BAgAEEM6CAgAEJECEIsDOgcIABBDEIsDOggIABCDARCLAzoHCAAQRhD5AToECAAQDToGCAAQFhAeOgUIIRCgAToHCCEQChCgAToECCEQClCy4qgNWKXWqQ1gkt-pDWgEcAR4AIABqgGIAZklkgEEMC4zMpgBAKABAaoBB2d3cy13aXq4AQI&sclient=psy-ab&ved=0ahUKEwiss4Tm-P7oAhUjjuYKHdMTDtMQ4dUDCAw&uact=5)
