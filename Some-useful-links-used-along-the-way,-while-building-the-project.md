@@ -1,4 +1,4 @@
-### [Calling a function on multiple data with different pair of arguments](https://stackoverflow.com/questions/39451844/call-a-function-multiple-times-with-more-than-one-argument-in-javascript)
+### [Calling a function on multiple data points with different pair of arguments](https://stackoverflow.com/questions/39451844/call-a-function-multiple-times-with-more-than-one-argument-in-javascript)
 > Cleaner code! aim is to have a DRY practice
 ### [Toggle list](https://www.w3schools.com/howto/howto_js_toggle_class.asp)
 > Creating info slats, that hold data retrieved from `json`.
