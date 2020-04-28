@@ -1,7 +1,7 @@
 ### [Calling a function on multiple data with different pair of arguments](https://stackoverflow.com/questions/39451844/call-a-function-multiple-times-with-more-than-one-argument-in-javascript)
 > Cleaner code! aim is to have a DRY practice
 ### [Toggle list](https://www.w3schools.com/howto/howto_js_toggle_class.asp)
-creating info slats, that hold data retrieved from `json`.
+> Creating info slats, that hold data retrieved from `json`.
 
 ### [Google search knowing more about map method](https://www.google.com/search?newwindow=1&sxsrf=ALeKk00MHi5fxYL3PLVgDLZftMtJvfqr0Q%3A1587658497275&ei=Ab-hXuyuEKOcmgfTp7iYDQ&q=using+map+method+and+foreach&oq=using+map+method+and+foreach&gs_lcp=CgZwc3ktYWIQAzIICCEQFhAdEB46BAgAEEc6BQgAEJECOgIIADoFCAAQgwE6BAgjECc6BAgAEEM6CAgAEJECEIsDOgcIABBDEIsDOggIABCDARCLAzoHCAAQRhD5AToECAAQDToGCAAQFhAeOgUIIRCgAToHCCEQChCgAToECCEQClCy4qgNWKXWqQ1gkt-pDWgEcAR4AIABqgGIAZklkgEEMC4zMpgBAKABAaoBB2d3cy13aXq4AQI&sclient=psy-ab&ved=0ahUKEwiss4Tm-P7oAhUjjuYKHdMTDtMQ4dUDCAw&uact=5)
 
