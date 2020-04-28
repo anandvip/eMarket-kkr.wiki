@@ -14,3 +14,6 @@ creating info slats, that hold data retrieved from `json`.
 ### [Youtube Javascript, Switch Statement](https://youtu.be/9M4XKi25I2M?t=9384)
 
 ### [How can i convert form data into JSON object](https://www.learnwithjason.dev/blog/get-form-values-as-json/)
+
+### [Add a pseudo class ::after & content as shop or shops to bizCount  ](https://stackoverflow.com/questions/4481485/changing-css-pseudo-element-styles-via-javascript)
+> Grammatically the number 5 is more so must read 5shops and 1 should read 1shop 
