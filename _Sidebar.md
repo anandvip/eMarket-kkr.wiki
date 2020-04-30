@@ -1,2 +1,3 @@
 # Quick links
-[Online JSONBIN ](https://jsonbin.io/api-reference/bins/read#request-headers)
+<a href="https://jsonbin.io/api-reference/bins/read#request-headers" target="_blank">Online JSONBIN</a>
+
