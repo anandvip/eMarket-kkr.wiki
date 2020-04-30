@@ -1,4 +1,4 @@
-# Quick links
+# Quick JSON links
 
 1. [JSONBIN](https://jsonbin.io/api-reference/bins/read#request-headers)
 2. [ExtendsClass](https://extendsclass.com/json-storage.html)
