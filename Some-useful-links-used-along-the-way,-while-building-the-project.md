@@ -11,6 +11,8 @@
 
 ### [Map method is interesting](https://medium.com/@JeffLombardJr/understanding-foreach-map-filter-and-find-in-javascript-f91da93b9f2c)
 
+### [Simplify your JavaScript – Use .map(), .reduce(), and .filter()](https://medium.com/poka-techblog/simplify-your-javascript-use-map-reduce-and-filter-bd02c593cc2d)
+
 ### [Each time Map method surprises me](https://danmartensen.svbtle.com/javascripts-map-reduce-and-filter)
 
 ### [Youtube Javascript, Switch Statement](https://youtu.be/9M4XKi25I2M?t=9384)
