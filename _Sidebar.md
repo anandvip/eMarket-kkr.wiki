@@ -1,5 +1,6 @@
 # Quick links
-
+## Tips to remember
+[Remember these tips when coding](https://mythbusters.js.org/#/)
 ### JSON server for App
 1. [JSONBIN](https://jsonbin.io/api-reference/bins/read#request-headers)
 2. [ExtendsClass](https://extendsclass.com/json-storage.html)
