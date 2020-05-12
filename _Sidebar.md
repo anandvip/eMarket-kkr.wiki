@@ -9,6 +9,7 @@
 
 ### Encode / Decode Messages
 * [Encode / Decode form submissions](https://www.urldecoder.org/)
+* [Another encoding tool](https://encoding.tools/#base64-decoder)
 
 ### Color Pairing
 [Pick Your Colors](https://vanschneider.com/colors)
